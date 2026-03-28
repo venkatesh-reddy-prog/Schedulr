@@ -1,6 +1,6 @@
 -- ============================================================
 --  SCHEDULR — PostgreSQL Database Schema
---  Run: psql -d schedulr -f schema.sql
+--  Run from backend/: psql -d schedulr -f src/schema.sql
 -- ============================================================
 
 -- Enable UUID extension

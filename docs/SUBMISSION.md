@@ -187,8 +187,9 @@ scheduled_start TIMESTAMPTZ NOT NULL
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/yourname/schedulr
-cd schedulr/backend && npm install
+git clone https://github.com/venkatesh-reddy-prog/Schedulr.git
+cd Schedulr/backend
+npm install
 
 # 2. Configure environment
 cp .env.example .env
@@ -199,11 +200,11 @@ psql -U postgres -c "CREATE DATABASE schedulr"
 psql -d schedulr -f src/schema.sql
 
 # 4. Start backend
-node src/server.js   # or: npm run dev (with nodemon)
+npm start
 
 # 5. Open frontend
-# Simply open frontend/index.html in browser
-# OR serve via: npx serve frontend/
+# Open ../index.html in a browser
+# OR from the repo root run: npx serve .
 ```
 
 ---
